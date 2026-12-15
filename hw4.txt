@@ -1,0 +1,4 @@
+Based on the Homework 3 add the following triggers:
+
+1. Row-level trigger for calculating at least one field (column) automatically based on values presented in other fields (columns) of the same record (row).
+2. Statement-level trigger for calculating independent value based on the record (row) activity (insert/delete/update).

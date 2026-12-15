@@ -1,0 +1,14 @@
+Course work is a complicated, structured project that aims to solve a specific task.
+According to the flow of our course, developments performed in laboratory works should form the course work project at the end of our course.
+
+Before starting an actual development the following points need to be covered:
+
+1. The first step in course work development is to specify the aim of the project you are interested in. It can be anything: an online shop with hardware, an event's management platform, a pet clinic, an ant counting system, and so on.
+
+2. Based on the specified topic, the structure of the database needs to be defined according to materials presented in lectures: what data is going to be processed, how it will be stored, how it will be processed, etc.
+
+3. After determining all requirements for the system, the design of the database needs to be specified: what tables will be used, which tables need to be linked and how they are going to be linked, what output of such data processing can be achieved, etc.
+
+4. After the requirements, structure, and design of the database are specified, the development can begin. Choose one of the database systems you would like to use and start your implementation.
+
+This is where your homework and lab work begin.PK                  

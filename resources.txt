@@ -1,0 +1,11 @@
+In order to prepare homework and course work you need to have access to a database management system.
+You can install any you prefer locally on your machine, such as MySQL, PostgreSQL, Oracle, Mamp etc.
+For those who do not wish to install a database management system, you can utilize any online implementation. One of those is https://livesql.oracle.com/ (for now we are going to use this one, so register yourself for lab work)
+
+To help students gather missing knowledge and prepare a homework tasks additional resources are provided in this section.
+1. Webpage about SQL queries, functions, etc. Includes examples and images.
+    https://www.programiz.com/sql
+2. For those who prefer videos compared to reading you can find the following course useful for you.
+    https://www.youtube.com/watch?v=XLTiRnizQo4&list=PL_c9BZzLwBRJ8f9-pSPbxSSG6lNgxQ4m9
+3. Beloved by developers the holy mighty Stackoverflow, contains answers for almost any question
+    https://stackoverflow.com/search?q=%5Bsql%5D+many+to+manyPK                  

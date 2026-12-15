@@ -1,0 +1,13 @@
+After you have specified the aim of your project, the structure of the database, and designed the required operations, then...
+
+Develop the Database in the chosen system which should involve:
+
+3-5 tables
+Tables should contain primary keys, foreign keys, references.
+Prepopulate some records in each table using INSERT query.
+Prepare SQL calls (drafts) for:
+
+INSERT query for each table
+SELECT query for each table
+UPDATE query for each table
+DELETE query for each table

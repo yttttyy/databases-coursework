@@ -1,0 +1,8 @@
+The course work consists of the homeworks that was performed during this course. To prepare the course work follow this steps:
+1. Compile all homeworks into a single SQL code;
+2. Compile SQL code into a single database schema for live presentation (for Oracle users) / prepare php for MySQL users;
+3. Bulk upload data into the tables according to the topic you have defined;
+4. Prepare SQL queries to be performed - insert/update/delete/select/join/etc.
+
+Course work is going to be defended in a mid of December, details on the defense will be provided closer to those dates. 
+In addition to the live presentation for the defense it is suggested (not obligatory) to prepare a small presentation in a free form that might contain the schema of the database, answers to most relevant questions regarding it, and explanations on database objects that are used in the project.

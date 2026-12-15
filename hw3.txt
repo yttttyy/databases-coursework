@@ -1,0 +1,3 @@
+Based on your Homework 1 and Homework 2 the normalization of the database need to be performed.
+
+Tables can be normalized on the design stage or with ALTERing them.

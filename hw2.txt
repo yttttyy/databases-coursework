@@ -1,0 +1,9 @@
+The development created in Homework 1 should be extended with the following functionality:
+
+1. Implement sequences, use them in tables and SQL queries to automate a primary key (id/uuid) generation.
+2. Incorporate indexes on columns that most frequently are going to be used in database management.
+3. Change some SQL queries for aliases and synonyms utilization.
+4. Implement at least one Regular Expression
+5. Create and use at least one view
+
+All steps should have a logical background of "why" they were implemented.
